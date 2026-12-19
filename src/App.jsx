@@ -3,6 +3,7 @@ import { StickyAnnouncementBar } from "./components/layout/StickyAnnouncementBar
 import { Navbar } from "./components/layout/Navbar";
 import { Footer } from "./components/layout/Footer";
 import { SEO } from "./components/common/SEO";
+import { WinterSnow } from "./components/winter";
 
 import { HomePage } from "./pages/Home";
 import { ServicesPage } from "./pages/Services";
@@ -228,6 +229,10 @@ export default function App() {
       </div>
 
       <Footer onNavigate={navigateTo} />
+
+      <WinterSnow
+        routeKey={`${route.page}-${route.serviceId || ""}-${route.workId || ""}`}
+      />
     </div>
   );
 }

@@ -3,6 +3,10 @@ import { siteContent } from "../../data/siteContent";
 import { Button } from "../ui/Button";
 import { Badge } from "../ui/Badge";
 import {
+  ChristmasGarlandAccent,
+  WinterHeroScene,
+} from "../winter";
+import {
   ShieldCheck,
   Users,
   ArrowRight,
@@ -22,7 +26,8 @@ export function Hero({ onNavigate }) {
   ];
 
   return (
-    <section className="relative pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-32 overflow-hidden pragmatto-light-mesh border-b border-slate-200/80">
+    <section className="relative pt-14 pb-24 sm:pt-20 sm:pb-32 lg:pt-24 lg:pb-36 overflow-hidden pragmatto-light-mesh border-b border-slate-200/80">
+      <ChristmasGarlandAccent />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 items-center">
           {/* Left Column: Headline, Description, Trust Grid & CTAs */}
@@ -190,6 +195,7 @@ export function Hero({ onNavigate }) {
           </div>
         </div>
       </div>
+      <WinterHeroScene />
     </section>
   );
 }

@@ -2,12 +2,13 @@ import React from 'react';
 import { siteContent } from '../../data/siteContent';
 import { SectionHeading } from '../ui/SectionHeading';
 import { FeatureCard } from '../ui/FeatureCard';
+import { WinterWhiteBannerScene } from '../winter';
 
 export function WhyChooseUs() {
   const { whyPragmatto } = siteContent;
 
   return (
-    <section className="py-20 lg:py-28 bg-white relative overflow-hidden">
+    <section className="pt-20 lg:pt-28 pb-8 lg:pb-12 bg-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         <SectionHeading
@@ -28,6 +29,8 @@ export function WhyChooseUs() {
             />
           ))}
         </div>
+
+        <WinterWhiteBannerScene />
 
       </div>
     </section>
